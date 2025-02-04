@@ -100,8 +100,8 @@ alternate color palette for this item
 #### Texture Layers
 
 By default, the mod will look for a texture with the same ID as the item in the `items` directory e.g.
-`minecraft:leather_helmet` -> `minecraft:item/leather_helmet` to use as the base texture for the model.
-This can be changed to any other texture in the `block` [atlas](https://minecraft.wiki/w/Atlas) like so
+`minecraft:leather_helmet -> minecraft:item/leather_helmet` to use as the base texture for the model.
+This can be changed to any other texture in the [block atlas](https://minecraft.wiki/w/Atlas) like so
 
 ```json
 {
